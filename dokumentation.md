@@ -1,6 +1,8 @@
 
 
 
-[[installation]]
-[[lærevejledning]]
+[[Installation]]
+
 [[Game frame]]
+
+[[Teachers guide]]
