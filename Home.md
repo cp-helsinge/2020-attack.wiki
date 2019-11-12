@@ -5,7 +5,7 @@
 
 
 ***
-# Color
+# Colorhttps://guides.github.com/activities/hello-world/
 Colors are in RGB format. (Red, Green, Blue) Each with a value from 0 to 255 (bright) Ex. Purple = (127,0,127)
 
 * Use an on-line color picker to find just the right color: [htmlcolorcodes.com](https://htmlcolorcodes.com/)
@@ -22,7 +22,9 @@ Read the RGB color values and write it as (R,G,B)
 # Sound
 
 ***
-
+# Github
+Sharing, working together an  managing versions with github.
+See this guide: [Guide to github](https://guides.github.com/activities/hello-world/)
 
  
 
