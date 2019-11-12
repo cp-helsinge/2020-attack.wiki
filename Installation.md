@@ -24,3 +24,10 @@ type:
 
 
 
+Python modules:
+Install with:
+
+    pip install pygame PyQt5 PyQtWebEngine 
+
+On linux use pip3
+
