@@ -19,7 +19,7 @@
 * enter that folder in the command prompt and clone the Game-frame
 
 type:
-
+    git config --global credential.helper store
     git clone <the clone string you just copied>
 
 
@@ -31,3 +31,9 @@ Install with:
 
 On linux use pip3
 
+
+## Visual Studio Code
+
+
+preferences:
+git: auto stash on
