@@ -41,6 +41,7 @@ Spillet starter:
 *	Vi lægger planen ind på GITHUB så alle kan følge med i hvad der skal laves og af hvem
 *	Alle kan arbejde hjemmefra hvis de ønsker, men ellers bygger vi sammen spillet op i hver lektion. Når vi har løst de opgaver vi selv har stillet, lægger vi en ny plan for næste spiludvidelse.
 *	Rettigheder til spillet, hvem skal kunne spille det
+
 Indlæg med guldkorn:
 *	Farvelære (spektrum, frekvens, RGB)
 *	Blitte
