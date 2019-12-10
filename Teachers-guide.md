@@ -5,9 +5,9 @@
 Kontakte elever inden opstart, omkring hardware og adgang
 
 Introduktion:
-•	Lære hindanden at kende
-•	Hvem kan hvad
-•	Forventninger til kurset
+*	Lære hindanden at kende
+*	Hvem kan hvad
+*	Forventninger til kurset
 
 Gennemgang af forløbet:
 •	Vise dem spillet som det kan se ud
