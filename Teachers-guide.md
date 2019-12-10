@@ -1,6 +1,6 @@
 # oplæg til undervisnings plan 2020
 ## Martin Kristensen 10.12.2019
-                                            # Undervisnings plan 2020
+                            ** Undervisnings plan 2020**
 
 Kontakte elever inden opstart, omkring hardware og adgang
 
