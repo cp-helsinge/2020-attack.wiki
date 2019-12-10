@@ -33,7 +33,6 @@ Lave de første øvelser sammen i plenum:
 *	Vise hvordan vi sørger svar, på nettet
 *	Vise hvordan vi fejl finder i vores Visual Studio Code
 *	Husk at teste din ændring inden du kommitter
-
 Spillet starter:
 *	Lave en plan ”storyboard” for vores spil, hvad skal det indeholde? 
 *	Når 1. plan er klar, Gennemgår vi basis spillets funktioner, så alle har en ide om sammenhængen i funktionerne, samt kigger på evt. basis udvidelser i forhold til vores ”story”
