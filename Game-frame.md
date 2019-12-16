@@ -35,7 +35,8 @@ is a list of descaled images, that can be used individually
 Example:
 
     import pygame
-    from pygame.locals import *
+    from game_object import animation
+    
     ufo = animation.Animate("ufo.png",(150,75),20,-1,(100,50)) 
     pygame.init()
     window = pygame.display.set_mode((800,600)) 
