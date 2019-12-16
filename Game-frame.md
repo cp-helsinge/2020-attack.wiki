@@ -55,3 +55,6 @@ Example:
       pygame.display.flip()
     
     pygame.quit()
+
+
+![](https://github.com/cp-helsinge/2020-attack/tree/master/wiki_image/ufo.gif)
