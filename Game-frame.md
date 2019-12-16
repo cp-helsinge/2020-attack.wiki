@@ -10,9 +10,6 @@ Formats:
 * image file series. A collection of image files, that together forms an animation. All image files has the same names, with an index number added to it; like alien_1.png, aline_2.png, ...
 * image file containing a sprite map. It's just a regular image file, but the image is a collection of smaller images, put together. All the small images, must have the same size, so that the program can split the image op, into frames.
 
-![sprite map](https://st4.depositphotos.com/9251776/25154/v/1600/depositphotos_251545836-stock-illustration-walking-light-brown-hen-and.jpg) 
-
-
 Class:
 
     Animate(file_name [, rectangle [,  frame rate [, loops [, sprite map rectangle ]]]] )
