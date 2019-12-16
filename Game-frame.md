@@ -41,7 +41,7 @@ Example:
     window = pygame.display.set_mode((800,600)) 
     clock = pygame.time.Clock()
     
-    ufo = animation.Animate("ufo.png",(150,75),20,-1,(100,50)) 
+    ufo = animation.Animate("ufo.png",(200,200,150,75),20,-1,(100,50)) 
         
     stop = False
     while not stop:
