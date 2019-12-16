@@ -18,6 +18,8 @@ Read the RGB color values and write it as (R,G,B)
 * Use a photo app like Photo Shop (Expensive) og GIMP (Free) to edit photos or high resolution images.
 * Use google to search for images, by name. type a few descriptive words, and image format (png jpg gif icon etc.)
 
+# Animation
+[https://www.youtube.com/results?search_query=How+to+Create+Pixel+Art+and+Animations+with+Piskel+Tutorial+](Toturial videos on animation with piskelapp)
 ***
 # Sound
 
