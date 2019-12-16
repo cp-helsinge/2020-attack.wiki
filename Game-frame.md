@@ -30,3 +30,25 @@ the get_surface function, takes care of frame rates and looping.
 is a list of descaled images, that can be used individually 
 
     Aminate.rect
+
+
+Example:
+
+    import pygame
+    from pygame.locals import *
+    ufo = animation.Animate("ufo.png",(150,75),20,-1,(100,50)) 
+    pygame.init()
+    window = pygame.display.set_mode((800,600)) 
+    clock = pygame.time.Clock()
+    
+    stop = False
+    while not stop:
+      clock.tick( 30 )
+      for event in pygame.event.get():
+        if event.type == pygame.QUIT: stop = True
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE: stop = True
+      window.fill((150,150,0))
+      window.blit(ufo.surface(),ufo.rect)
+      pygame.display.flip()
+    
+    pygame.quit()
