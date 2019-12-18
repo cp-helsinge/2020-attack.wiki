@@ -7,7 +7,6 @@ Kontakte elever inden opstart, omkring hardware og adgang
 
 Introduktion:
 *	Lære hindanden at kende
-*	ny linje test
 *	Hvem kan hvad
 *	Forventninger til kurset
 
