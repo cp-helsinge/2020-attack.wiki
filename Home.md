@@ -87,3 +87,20 @@ Sound Engineer is the person responsible for the sound effect and sound programm
 6. Tester
 
 Game Tester is the person who tests all the flow of the game and graphics quality. A tester is a final person which assure the quality of the game and identify its flow or bugs before they can go to end user. It takes a very skillful person to find the issue and should have a very good understanding of the game and its concept.
+
+
+
+
+
+# Style Guide for Python Code
+Coding style, naming conversions etc. Is important, when we work together. 
+For Python programmers world wide, it is good practice to follow the [guide lines described as PEP-8]/https://www.python.org/dev/peps/pep-0008/)
+The coding style describes how to name variables, functions, classes, files and other names in the program.
+Here are a few important ones:
+
+* Classes are Camel case: AllWordsStartsWithCapitalLetters
+* Function and variables: use_underscore_names
+* file names: like variables, but short
+
+
+  
