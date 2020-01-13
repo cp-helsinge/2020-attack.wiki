@@ -25,15 +25,21 @@ Installerer relevante programmer:
 *	Hjælpe programmer til lyd & grafik
 *	OBS Studio
 Lave de første øvelser sammen i plenum:
-*	Print
+*	Print, inout
 *	While løkker
-*	Andre basis koder i Python
-*	Turtle
-*	Vise et par eksempler på hvad der ellers er lavet i Python
 *	Vise hvordan vi laver hjælpe tekster i vores program
-*	Vise hvordan vi sørger svar, på nettet
 *	Vise hvordan vi fejl finder i vores Visual Studio Code
+*	Turtle grafik
+*       for in range løkker
+*       arrayes: lister og dictionaries 
+*       funktioner
+*       klasser/objekter
+*	Andre basis koder i Python
+*	Vise et par eksempler på hvad der ellers er lavet i Python
+*	Vise hvordan vi sørger svar, på nettet
 *	Husk at teste din ændring inden du kommitter
+
+
 
 Spillet starter:
 *	Lave en plan ”storyboard” for vores spil, hvad skal det indeholde? 
