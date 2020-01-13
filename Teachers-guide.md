@@ -11,34 +11,34 @@ Kontakte elever inden opstart, omkring hardware og adgang
 *	Forventninger til kurset
 
 ### Gennemgang af forløbet:
-*	Vise dem spillet som det kan se ud
-*	Afstemme forventninger i forhold til hvad de kan nå at lære.
-*	Vise dem Visual Studio Code
-*	Vise dem GITHUB (vi skal huske at vise dem hvordan men kan spørge rundt i plenum hvis man har brug for hjælp til en opgave)
-*	Forklar kort hvordan det hænger sammen, gennemgå setupet, hvor vi skal arbejde på forskellige emner inden for spillet: 
-*	Handling (story), grafik, lyde, musik, effekter, baggrunde, level definering, spilindstillinger, flow, etc.
+* Vise dem spillet som det kan se ud
+* Afstemme forventninger i forhold til hvad de kan nå at lære.
+* Vise dem Visual Studio Code
+* Vise dem GITHUB (vi skal huske at vise dem hvordan men kan spørge rundt i plenum hvis man har brug for hjælp til en opgave)
+* Forklar kort hvordan det hænger sammen, gennemgå setupet, hvor vi skal arbejde på forskellige emner inden for spillet: 
+* Handling (story), grafik, lyde, musik, effekter, baggrunde, level definering, spilindstillinger, flow, etc.
 
 ### Installerer relevante programmer:
-*	Visual Studio Code
-*	Python programmer
-*	Oprette elever på GITHUB
-*	Hjælpe programmer til lyd & grafik
-*	OBS Studio
+* Visual Studio Code
+* Python programmer
+* Oprette elever på GITHUB
+* Hjælpe programmer til lyd & grafik
+* OBS Studio
 
 ### Lave de første øvelser sammen i plenum:
-*	Print, inout
-*	While løkker
-*	Vise hvordan vi laver hjælpe tekster i vores program
-*	Vise hvordan vi fejl finder i vores Visual Studio Code
-*	Turtle grafik
-*       for in range løkker
-*       arrayes: lister og dictionaries 
-*       funktioner
-*       klasser/objekter
-*	Andre basis koder i Python
-*	Vise et par eksempler på hvad der ellers er lavet i Python
-*	Vise hvordan vi sørger svar, på nettet
-*	Husk at teste din ændring inden du kommitter
+* Print, inout
+* While løkker
+* Vise hvordan vi laver hjælpe tekster i vores program
+* Vise hvordan vi fejl finder i vores Visual Studio Code
+* Turtle grafik
+* For in range løkker
+* Arrayes: lister og dictionaries 
+* Funktioner, parametre retur værdi, referencer (mutable/unmutable)
+* klasser/objekter
+* Andre basis koder i Python
+* Vise et par eksempler på hvad der ellers er lavet i Python
+* Vise hvordan vi sørger svar, på nettet
+* Husk at teste din ændring inden du kommitter
 
 
 
