@@ -5,12 +5,12 @@
 
 Kontakte elever inden opstart, omkring hardware og adgang
 
-Introduktion:
+### Introduktion:
 *	Lære hindanden at kende
 *	Hvem kan hvad
 *	Forventninger til kurset
 
-Gennemgang af forløbet:
+### Gennemgang af forløbet:
 *	Vise dem spillet som det kan se ud
 *	Afstemme forventninger i forhold til hvad de kan nå at lære.
 *	Vise dem Visual Studio Code
@@ -18,13 +18,14 @@ Gennemgang af forløbet:
 *	Forklar kort hvordan det hænger sammen, gennemgå setupet, hvor vi skal arbejde på forskellige emner inden for spillet: 
 *	Handling (story), grafik, lyde, musik, effekter, baggrunde, level definering, spilindstillinger, flow, etc.
 
-Installerer relevante programmer:
+### Installerer relevante programmer:
 *	Visual Studio Code
 *	Python programmer
 *	Oprette elever på GITHUB
 *	Hjælpe programmer til lyd & grafik
 *	OBS Studio
-Lave de første øvelser sammen i plenum:
+
+### Lave de første øvelser sammen i plenum:
 *	Print, inout
 *	While løkker
 *	Vise hvordan vi laver hjælpe tekster i vores program
@@ -41,7 +42,7 @@ Lave de første øvelser sammen i plenum:
 
 
 
-Spillet starter:
+### Spillet starter:
 *	Lave en plan ”storyboard” for vores spil, hvad skal det indeholde? 
 *	Når 1. plan er klar, Gennemgår vi basis spillets funktioner, så alle har en ide om sammenhængen i funktionerne, samt kigger på evt. basis udvidelser i forhold til vores ”story”
 *	Fordeling af arbejdsopgaver mellem eleverne, gerne i grupper af 2, men ellers alene.
@@ -49,7 +50,7 @@ Spillet starter:
 *	Alle kan arbejde hjemmefra hvis de ønsker, men ellers bygger vi sammen spillet op i hver lektion. Når vi har løst de opgaver vi selv har stillet, lægger vi en ny plan for næste spiludvidelse.
 *	Rettigheder til spillet, hvem skal kunne spille det
 
-Indlæg med guldkorn:
+### Indlæg med guldkorn:
 *	Farvelære (spektrum, frekvens, RGB)
 *	Blitte
 *	Objekter (class)
