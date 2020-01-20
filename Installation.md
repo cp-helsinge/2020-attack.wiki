@@ -27,7 +27,7 @@ type:
 Python modules:
 Install with:
 
-    pip install pygame PyQt5 PyQtWebEngine requests
+    pip install pygame PyQt5 PyQtWebEngine requests turtle
 
 On linux use pip3
 
