@@ -1,4 +1,4 @@
-
+# Github
 * Create an account on github.com
 
 * verify your e-mail, by following the link you just received
@@ -24,10 +24,23 @@ type:
 
 
 
-Python modules:
+# Python
+
+## Windown 10
+
+Install python3-tk 
+
+
+## linux 
+
+    sudo apt install python3-tk
+    pip3 install pygame PyQt5 PyQtWebEngine requests
+
+
+
 Install with:
 
-    pip install pygame PyQt5 PyQtWebEngine requests turtle
+    pip install pygame PyQt5 PyQtWebEngine requests 
 
 On linux use pip3
 
