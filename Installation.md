@@ -27,7 +27,7 @@ type:
 Python modules:
 Install with:
 
-    pip install pygame PyQt5 PyQtWebEngine 
+    pip install pygame PyQt5 PyQtWebEngine json requests
 
 On linux use pip3
 
