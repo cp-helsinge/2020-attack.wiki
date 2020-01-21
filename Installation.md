@@ -28,19 +28,24 @@ type:
 
 ## Windown 10
 
-Install python3-tk 
+        Install python3 ???
+        pip install pygame PyQt5 PyQtWebEngine requests 
 
 
 ## linux 
 
+    sudo apt install python3-pip
     sudo apt install python3-tk
+
     pip3 install pygame PyQt5 PyQtWebEngine requests
 
+Fixing and upgrading:
+
+    pip install --upgrade pip setuptools
 
 
 Install with:
 
-    pip install pygame PyQt5 PyQtWebEngine requests 
 
 On linux use pip3
 
