@@ -5,8 +5,11 @@ Her redigere jeg et stykke tid.. Skal lige lære formatering m.m.
 Hent og installer python3 (3.7!!!!??) fra:
 www.python.org
 
-64-bit eller 32-bit
-(begge? Simon?)
+64-bit eller 32-bit (Alt efter OS..)
+
+Download Git fra: (Hent evt notepad++ inden)
+https://git-scm.com/download/win
+
 
 Under installation vær sikker på at vælge: 
 Add Python to PATH
