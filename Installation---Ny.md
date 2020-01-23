@@ -26,6 +26,10 @@ Hent og installer vscode fra: https://code.visualstudio.com/Download
 
 Genstart computeren endnu engang efter installattionen.
 
+
+***
+
+
 ### Tjek systemvariabler, tilføj også script i roaming.
 
 Win key->Skriv "varia" og vælg "Redigere Systemvariabler"->Klik på "Miljøvariabler" 
