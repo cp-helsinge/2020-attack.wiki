@@ -19,7 +19,7 @@ Hent evt [notepad++](https://notepad-plus-plus.org/downloads/) inden. (dette er 
 
 Genstart computeren pga PATH ændring
 
-#VSCode
+# VSCode
 
 Hent og installer vscode fra: https://code.visualstudio.com/Download
 Vælg alle flueben under installationen. (åben fra bibliotek m.m.)
@@ -46,7 +46,7 @@ Gå til "Marketplace" og installer Python Tilføjelsen.
 I terminal vinduet skrives følgende kommando:
 ”pip3 install pygame PyQt5 PyQtWebEngine requests”
 
-#Arbejdsmappe
+# Arbejdsmappe
 Lav en ny mappe på skrivebord kaldet ”py”
 (højreklik → ny → mappe)
 
@@ -55,3 +55,4 @@ c:\users\Brugernavn>"cd Desktop"
 c:\users\Brugernavn>"cd py"
 c:\users\Brugernavn>"git clone https://github.com/cp-helsinge/2020-attack.git"
 
+Luk vinduet, åben mappen på skrivebordet, højreklik i mappen og vælg "Åben i vscode"
