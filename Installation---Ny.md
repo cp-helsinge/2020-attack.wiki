@@ -54,7 +54,7 @@ Gå til "Marketplace" og installer Python Tilføjelsen.
 I terminal vinduet skrives følgende kommando:
 ”pip3 install pygame PyQt5 PyQtWebEngine requests”
 
-# Arbejdsmappe
+### Arbejdsmappe
 Lav en ny mappe på skrivebord kaldet ”py”
 (højreklik → ny → mappe)
 
