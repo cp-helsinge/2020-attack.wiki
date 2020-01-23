@@ -8,9 +8,9 @@ Hent Python3 (3.7!) fra: [www.python.org](http://www.python.org)
 Version 3.7 - 64-bit eller 32-bit - Alt efter Windows version
 
 Under installation vær sikker på at vælge: 
-Add Python to PATH
+* Add Python to PATH
 (for at kunne køre python.exe fra hvilket som helst placering på commando prompt’en)
-Disable Path Length
+* Disable Path Length
 (for ikke at få fejl ved lange bibilioteks mapper/undermapper)
 
 # Git
@@ -50,7 +50,7 @@ I terminal vinduet skrives følgende kommando:
 Lav en ny mappe på skrivebord kaldet ”py”
 (højreklik → ny → mappe)
 
-start commandoprompt (win tast → skriv ”cmd” → tryk ”enter”)
+Start commandoprompt (win tast → skriv ”cmd” → tryk ”enter”)
 c:\users\Brugernavn>"cd Desktop"
 c:\users\Brugernavn>"cd py"
 c:\users\Brugernavn>"git clone https://github.com/cp-helsinge/2020-attack.git"
