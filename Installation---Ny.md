@@ -22,23 +22,27 @@ Genstart computeren pga PATH ændring
 # VSCode
 
 Hent og installer vscode fra: https://code.visualstudio.com/Download
-Vælg alle flueben under installationen. (åben fra bibliotek m.m.)
+* Vælg alle flueben under installationen. (åben fra bibliotek m.m.)
 
 Genstart computeren endnu engang efter installattionen.
 
-Tjek systemvariabler, tilføj også script i roaming.
+### Tjek systemvariabler, tilføj også script i roaming.
 
 Win key->Skriv "varia" og vælg "Redigere Systemvariabler"->Klik på "Miljøvariabler" 
 kontroller PATH og indsæt "
 C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python38\
 C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python38\Scripts
 
-indsæt ny:
+Indsæt herefter ny:
 C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python38\
 C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python38\Scripts
 
 Genstart computeren endnu engang 
-(der er en nemmere måde, men den har jeg ikke pt :-) )
+_(der er en nemmere måde, men den har jeg ikke pt :-) )_
+
+
+***
+
 
 Åben VSCode og lad den starte op..
 Gå til "Marketplace" og installer Python Tilføjelsen.
