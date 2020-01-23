@@ -45,8 +45,7 @@ Genstart computeren endnu engang
 _(der er en nemmere måde, men den har jeg ikke pt :-) )_
 
 
-***
-
+### VSCode opsætning
 
 Åben VSCode og lad den starte op..
 Gå til "Marketplace" og installer Python Tilføjelsen.
