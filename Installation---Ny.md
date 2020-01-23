@@ -57,9 +57,9 @@ I terminal vinduet skrives følgende kommando:
 Lav en ny mappe på skrivebord kaldet ”py”
 (højreklik → ny → mappe)
 
-Start commandoprompt (win tast → skriv ”cmd” → tryk ”enter”)
-c:\users\Brugernavn>"cd Desktop"
-c:\users\Brugernavn>"cd py"
-c:\users\Brugernavn>"git clone https://github.com/cp-helsinge/2020-attack.git"
+* Start commandoprompt (win tast → skriv ”cmd” → tryk ”enter”)
+* c:\users\Brugernavn>"cd Desktop"
+* c:\users\Brugernavn>"cd py"
+* c:\users\Brugernavn>"git clone https://github.com/cp-helsinge/2020-attack.git"
 
 Luk vinduet, åben mappen på skrivebordet, højreklik i mappen og vælg "Åben i vscode"
