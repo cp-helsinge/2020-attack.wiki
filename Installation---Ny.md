@@ -32,14 +32,14 @@ Genstart computeren endnu engang efter installattionen.
 
 ### Tjek systemvariabler, tilføj også script i roaming.
 
-Win key->Skriv "varia" og vælg "Redigere Systemvariabler"->Klik på "Miljøvariabler" 
+* Win key->Skriv "varia" og vælg "Redigere Systemvariabler"->Klik på "Miljøvariabler" 
 kontroller PATH og indsæt "
-C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python38\
-C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python38\Scripts
+* * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python38\
+* * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python38\Scripts
 
-Indsæt herefter ny:
-C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python38\
-C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python38\Scripts
+* Indsæt herefter ny:
+* * C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python38\
+* * C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python38\Scripts
 
 Genstart computeren endnu engang 
 _(der er en nemmere måde, men den har jeg ikke pt :-) )_
@@ -51,7 +51,7 @@ _(der er en nemmere måde, men den har jeg ikke pt :-) )_
 Gå til "Marketplace" og installer Python Tilføjelsen.
 
 I terminal vinduet skrives følgende kommando:
-”pip3 install pygame PyQt5 PyQtWebEngine requests”
+* ”pip3 install pygame PyQt5 PyQtWebEngine requests”
 
 ### Arbejdsmappe
 Lav en ny mappe på skrivebord kaldet ”py”
