@@ -1,11 +1,9 @@
-Her redigere jeg et stykke tid.. Skal lige lære formatering m.m.
-/Henrik :-)
 
 
 ***
 # Python
 Hent Python3 (3.7!) fra: [www.python.org](http://www.python.org)
-Version 3.7 - 64-bit eller 32-bit - Alt efter Windows version
+Version 3.7 - 64-bit  -
 
 Under installation vær sikker på at vælge: 
 * Add Python to PATH
