@@ -33,12 +33,12 @@ Genstart computeren endnu engang efter installattionen.
 
 * Win key->Skriv "varia" og vælg "Redigere Systemvariabler"->Klik på "Miljøvariabler" 
 kontroller PATH og indsæt "
-* * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python38\
-* * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python38\Scripts
+* * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python37\
+* * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python37\Scripts
 
 * Indsæt herefter ny:
-* * C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python38\
-* * C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python38\Scripts
+* * C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python37\
+* * C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python37\Scripts
 
 Genstart computeren endnu engang 
 _(der er en nemmere måde, men den har jeg ikke pt :-) )_
