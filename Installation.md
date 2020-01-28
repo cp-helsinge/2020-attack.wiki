@@ -19,7 +19,7 @@ Genstart computeren pga PATH ændring
 
 # VSCode
 
-Hent og installer vscode fra: https://code.visualstudio.com/Download
+Hent og installer vscode fra: https://aka.ms/win32-x64-user-stable
 * Vælg alle flueben under installationen. (åben fra bibliotek m.m.)
 
 Genstart computeren endnu engang efter installattionen.
