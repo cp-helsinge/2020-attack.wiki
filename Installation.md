@@ -12,9 +12,7 @@ Under installation vær sikker på at vælge:
 (for ikke at få fejl ved lange bibilioteks mapper/undermapper)
 
 # Git
-Download Git fra: [https://git-scm.com/download/win](https://github.com/git-for-windows/git/releases/download/v2.25.0.windows.1/Git-2.25.0-64-bit.exe)
-
-Hent evt [notepad++](https://notepad-plus-plus.org/downloads/) inden. (dette er dog ikke nødvendigt..)
+Download Git fra: [https://git-scm.com/download/win](https://github.com/git-for-windows/git/releases/download/v2.25.0.windows.1/Git-2.25.0-64-bit.exe)  Hent evt [notepad++](https://notepad-plus-plus.org/downloads/) inden. (dette er dog ikke nødvendigt..)
 
 Genstart computeren pga PATH ændring
 
