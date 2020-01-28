@@ -36,9 +36,9 @@ kontroller PATH og indsæt "
 * * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python37\
 * * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python37\Scripts
 
-* Indsæt herefter ny:
-* * C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python37\
-* * C:\Users\Henrik H. Jensen\AppData\Roaming\Programs\Python\Python37\Scripts
+* Indsæt herefter ny:  (UDSKIFT BRUGERNAVN Med dit eget :+1: )
+* * C:\Users\BRUGERNAVN\AppData\Roaming\Programs\Python\Python37\
+* * C:\Users\BRUGERNAVN\AppData\Roaming\Programs\Python\Python37\Scripts
 
 Genstart computeren endnu engang 
 _(der er en nemmere måde, men den har jeg ikke pt :-) )_
@@ -59,6 +59,6 @@ Lav en ny mappe på skrivebord kaldet ”py”
 * Start commandoprompt (win tast → skriv ”cmd” → tryk ”enter”)
 * c:\users\Brugernavn>"cd Desktop"
 * c:\users\Brugernavn>"cd py"
-* c:\users\Brugernavn>"git clone https://github.com/cp-helsinge/2020-attack.git"
+* c:\users\Brugernavn>"git clone https://github.com/cp-helsinge/Base1.git"
 
 Luk vinduet, åben mappen på skrivebordet, højreklik i mappen og vælg "Åben i vscode"
