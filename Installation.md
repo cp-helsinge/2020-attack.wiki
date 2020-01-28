@@ -14,6 +14,8 @@ Under installation vær sikker på at vælge:
 # Git
 Download Git fra: [https://git-scm.com/download/win](https://github.com/git-for-windows/git/releases/download/v2.25.0.windows.1/Git-2.25.0-64-bit.exe) 
 
+Under installation for Husk at sætte flueben ved PATH hvis ikke det allerede er det.
+
 Genstart computeren pga PATH ændring
 
 # VSCode
