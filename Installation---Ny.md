@@ -2,8 +2,8 @@
 
 ***
 # Python
-Hent Python3 (3.7!) fra: [www.python.org](http://www.python.org)
-Version 3.7 - 64-bit  -
+Hent Python3 (3.7!) fra: [www.python.org](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe)
+Version 3.7.6 - 64-bit 
 
 Under installation vær sikker på at vælge: 
 * Add Python to PATH
@@ -12,7 +12,7 @@ Under installation vær sikker på at vælge:
 (for ikke at få fejl ved lange bibilioteks mapper/undermapper)
 
 # Git
-Download Git fra: [https://git-scm.com/download/win](https://git-scm.com/download/win)
+Download Git fra: [https://git-scm.com/download/win](https://github.com/git-for-windows/git/releases/download/v2.25.0.windows.1/Git-2.25.0-64-bit.exe)
 Hent evt [notepad++](https://notepad-plus-plus.org/downloads/) inden. (dette er dog ikke nødvendigt..)
 
 Genstart computeren pga PATH ændring
